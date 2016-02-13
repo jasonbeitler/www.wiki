@@ -1,0 +1,1 @@
+I am not going to re-invent the wheel here. Just go see this GitHub page [DNSCrypt Simonclausen](https://github.com/simonclausen/dnscrypt-autoinstall)
