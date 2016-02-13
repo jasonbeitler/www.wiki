@@ -1,1 +1,1 @@
-I am not going to re-invent the wheel here. Just go see this GitHub page [DNSCrypt Simonclausen](https://github.com/simonclausen/dnscrypt-autoinstall)
+I am not going to re-invent the wheel here. Just go see this GitHub page <a href="https://github.com/simonclausen/dnscrypt-autoinstall" target="_blank">DNSCrypt Simonclausen</a>
