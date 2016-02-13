@@ -3,8 +3,8 @@
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/OS-X-DNSCrypt)<BR>
 [FileVault](https://github.com/jasonbeitler/www/wiki/FileVault-OS-X)<BR>
 ## Linux
-[ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)
-[DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)
+[ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
+[DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)<BR>
 ## Web
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
 
