@@ -1,4 +1,4 @@
-To install ArpOn on Linux just follow the simple directions below.
+To install ArpOn on Linux just follow the simple directions below. If you are unsure of what ArpON is, please see this link [http://arpon.sourceforge.net](http://arpon.sourceforge.net)
 
 1. `$sudo apt-get install arpon`
 2. `$sudo vim /etc/default/arpon`
