@@ -1,0 +1,1 @@
+After some testing, I just went with the Wiki on GitHub for the "blog" of my site. Anyway look to your right and find what you need.
