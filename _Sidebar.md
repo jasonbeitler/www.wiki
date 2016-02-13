@@ -4,6 +4,7 @@
 [FileVault](https://github.com/jasonbeitler/www/wiki/FileVault-OS-X)<BR>
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)
+[DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)
 ## Web
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
 
