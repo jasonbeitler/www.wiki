@@ -8,7 +8,8 @@ To install ArpOn on Linux just follow the simple directions below. If you are un
 4. In the DAMEON_OPTS for the uncommented one, you will need to add your network connection
    * `-q -f -i eth0 /var/log/arpon/arpon.log -g -s`
      * if you do not add your eth or wlan it will just pound your CPU
-5. Change RUN="no" to RUN="yes"
+5. Change the last line
+   * RUN="no" to RUN="yes"
 6. `$/etc/init.d/arpon start`
 
 That is it, you are good to go. It will even start on reboots.
