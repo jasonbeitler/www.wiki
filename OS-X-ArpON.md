@@ -6,7 +6,7 @@ First we need to setup proper sleep function on your machine.
 
 Next we need to setup SleepWatcher so the Daemon will run after you wake your machine from sleep.
 
-1. `$brew -v install sleep watcher`
+1. `$brew -v install sleepwatcher`
     * be sure to follow the on screen directions to setup it on reboots
 
 2. Copy the below config to /Library/LauncDaemons/org.sleep.arpon.plist<BR>
