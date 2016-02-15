@@ -31,4 +31,4 @@ Full disclosure, I did use VMware Fusion for many years. Then OS X 10.11 dropped
 7. When you create a new VM (or spin up an old one) make sure you add a second nic on HostOnly Adapter.
    * Most *nix machines will only configure 1 nic during install. If you dont catch it during the install, you will need to manually enable the second nic.
 
-All in all Virtual Box is not bad. I have been using it for about 6-7 months now and cannot justify going back to VMware for 70-120$ a year upgrade. If the worst part is I have to add a second nic to each VM, then okay I can deal with that for Free.
+All in all Virtual Box is not bad. I have been using it for about 6-7 months now and cannot justify going back to VMware for 70-150$ every couple of years to upgrade. If the worst part is I have to add a second nic to each VM, then okay I can deal with that for Free.
