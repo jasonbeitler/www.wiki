@@ -41,7 +41,7 @@ Samle output of vbd-list
             `empty ( RO): true`<BR>
            `device ( RO): xvdd`<BR>
 
-Now the long boring part
+## Now the long boring part
 
 Now that you have machine names + vdi-uuid you can play the migrate game, but you need to be carful here as well. If you mess this part up you will back to square one. For now leave the old vdi's in the old SR and follow these steps, very closely.
 
