@@ -9,3 +9,4 @@
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
 ## Virtualization
 [Virtual Box HostOnly](https://github.com/jasonbeitler/www/wiki/Virtual-Box-Local-Host)
+[Citrix Xen vdi-uuid Mapping](https://github.com/jasonbeitler/www/wiki/Citrix-Xen-Recover-VHD-UUID)
