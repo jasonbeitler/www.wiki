@@ -41,6 +41,8 @@ Samle output of vbd-list
             `empty ( RO): true`<BR>
            `device ( RO): xvdd`<BR>
 
+I will take a break here so you can get a pen, some paper and maybe coffee. Moving forward you will need to take some notes.
+
 ## Now the long boring part
 
 Now that you have machine names + vdi-uuid you can play the migrate game, but you need to be carful here as well. If you mess this part up you will back to square one. For now leave the old vdi's in the old SR and follow these steps, very closely.
@@ -49,7 +51,6 @@ Now that you have machine names + vdi-uuid you can play the migrate game, but yo
    * Only do one at a time trust me
 2. Create a new VM with the same specs and place the new vdi in the new SR
 3. Look at the new vdi-uuid from the new SR and make note of the uuid
-   * Here is where you need paper and a pen to take note of what you are doing
 4. Move the old vdi to the new SR
 5. From the CLI you will move the old vdi to the new vdi
    * Example
