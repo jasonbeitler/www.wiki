@@ -33,8 +33,10 @@ Now we can setup ArpOn
 
 1. `$brew install arpon`
 2. Create file `$ vim /usr/local/arpon_startup`
-   * Add this to the file you just created `/usr/local/sbin/arpon -f /var/log/arpon/arpon.log -g -i en1 -H -q`
+   * Add this to the file you just created 
+     * `/usr/local/sbin/arpon -f /var/log/arpon/arpon.log -g -i en1 -H -q`
    * If you want to know the args run `$sudo arpon -h`
+     * Also note the above only protects wifi, if you are on cat5 then you will need to change en1 to en0
 3. `$sudo chmod u+x /usr/local/arpon_startup`
 4. Next copy the config below to /Library/LaunchDaemons/org.arpon.startup.plist<BR>
 `<?xml version="1.0" encoding="UTF-8"?>`<BR>
