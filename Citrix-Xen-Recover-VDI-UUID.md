@@ -1,9 +1,9 @@
 ## Back Story
 This post came about when we had a hard drive fail in our NAS, then during the rebuild of the raid a second drive crashed. Yes it was a very very bad day. I spend the next 3-4 days recovering data and getting everything back up and running. 
 
-Little back story - At the time we had backups of data, but due to budget restraints we did not have full VM backups. The following is how I was able to map VHD's back to VM's.
+Little back story - At the time we had backups of data, but due to budget restraints we did not have full VM backups. The following is how I was able to map VDI's back to VM's.
 
-If you have ever migrated from ESX to Citrix Xen, then you might have noticed that VHD names come across as is. In ESX when you create a VM it creates a folder and with in that folder you have a few files, mainly the machine_name.vmx and Hard Disk1.vmdk. If you every have to restore them from a backup it is pretty easy to map them back. 
+If you have ever migrated from ESX to Citrix Xen, then you might have noticed that VDI names come across as is. In ESX when you create a VM it creates a folder and with in that folder you have a few files, mainly the machine_name.vmx and Hard Disk1.vmdk. If you every have to restore them from a backup it is pretty easy to map them back. 
 
 When using Citrix Xen, this does not happen for ova / ovf imports. When you import an ova / ovf into Citrix Xen it keeps the .vmdk name from ESX. If you have a few VM's you end up with something like this.
 
@@ -21,7 +21,7 @@ Now the fun part, when you look at the VHD Store in Citrix Xen you dont see Hard
 
 Now you are scratching your head right. How the bloody hell am I going to map Hard Disk1.vhd back to 021a205b-6dd6-4735-9cf3-18567730cbc9.vhd? Well that part is rather easy, but not very obvious.
 
-## Mapping to VHD's
+## Mapping to VDI's
 
 Now there are a few commands you can use to pull some info from Citrix Xen in the cli. 
 
@@ -52,11 +52,11 @@ Now that you have machine names + vdi-uuid you can play the migrate game, but yo
 2. Create a new VM with the same specs and place the new vdi in the new SR
 3. Look at the new vdi-uuid from the new SR and make note of the uuid
 4. Move the old vdi to the new SR
-5. From the CLI you will move the old vdi to the new vdi
+5. From the CLI you will move the old vhd to the new vhd
    * Example
-     * old uuid equals - 272626748u2yt6ye6.vdi
-     * new uuid equals - 362637uu626yfyu63.vdi
-     * $mv 362637uu626yfyu63.vdi 272626748u2yt6ye6.vdi
+     * old uuid equals - 272626748u2yt6ye6.vhd
+     * new uuid equals - 362637uu626yfyu63.vhd
+     * $mv 362637uu626yfyu63.vdi 272626748u2yt6ye6.vhd
 6. Now try to boot the new VM 
    * If it boots to the old OS you are good to go.. for that VM. Now repeat the above steps for all vdi's
 
