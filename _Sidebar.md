@@ -9,5 +9,5 @@
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
 ## Virtualization
 [Virtual Box HostOnly](https://github.com/jasonbeitler/www/wiki/Virtual-Box-Local-Host)<BR>
-[VirtualBox and OS X Guest](https://github.com/jasonbeitler/www/wiki/OS-X-in-VirtualBox-on-OS-X)<BR>
+[Virtual Box and OS X Guest](https://github.com/jasonbeitler/www/wiki/OS-X-in-VirtualBox-on-OS-X)<BR>
 [Citrix Xen vdi-uuid Mapping](https://github.com/jasonbeitler/www/wiki/Citrix-Xen-Recover-VDI-UUID)
