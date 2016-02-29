@@ -25,11 +25,11 @@ Now you are scratching your head right. How the bloody hell am I going to map Ha
 
 Now there are a few commands you can use to pull some info from Citrix Xen in the cli. 
 
-1. $xe vm-list
+1. `$xe vm-list`
   * This just gives you the list of VM's and their UUID, not very helpful
-2. $xe sr-list
+2. `$xe sr-list`
   * This only gives you SR's and their UUID, not helpful again
-3. $xe vbd-list
+3. `$xe vbd-list`
   * And we have a winner, this gives us exactly what we need.
 
 Samle output of vbd-list
