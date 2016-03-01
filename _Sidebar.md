@@ -2,6 +2,7 @@
 [ArpON ](https://github.com/jasonbeitler/www/wiki/OS-X-ArpON)<BR>
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/OS-X-DNSCrypt)<BR>
 [FileVault](https://github.com/jasonbeitler/www/wiki/FileVault-OS-X)<BR>
+[Homebrew Backup](https://github.com/jasonbeitler/www/wiki/Homebrew-Backup)<BR>
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)<BR>
