@@ -5,6 +5,7 @@
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)<BR>
+[Deny USB HID Linux](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Linux)<BR>
 ## Web
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
 ## Windows
