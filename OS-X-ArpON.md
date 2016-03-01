@@ -1,7 +1,7 @@
 If you are unsure of what ArpON is, please see this link [http://arpon.sourceforge.net](http://arpon.sourceforge.net)
 
 First we need to setup proper sleep function on your machine.
- 1. `$sudo pmset -a destroyfvkeyonstandby 1 hibernate mode 25`
+ 1. `$sudo pmset -a destroyfvkeyonstandby 1 hibernatemode 25`
     * This just destroys your FileVault Key after 25 seconds of hibernation. This means when you wake your machine from sleep you have to auth your FDE password + Login.
 
 Next we need to setup SleepWatcher so the Daemon will run after you wake your machine from sleep.
@@ -9,7 +9,7 @@ Next we need to setup SleepWatcher so the Daemon will run after you wake your ma
 1. `$brew -v install sleepwatcher`
     * be sure to follow the on screen directions to setup it on reboots
 
-2. Copy the below config to /Library/LauncDaemons/org.sleep.arpon.plist<BR>
+2. Copy the below config to /Library/LaunchDaemons/org.sleep.arpon.plist<BR>
 `<?xml version="1.0" encoding="UTF-8"?>`<BR>
 `<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/ PropertyList-1.0.dtd"> `<BR>
 `<plist version="1.0">`<BR>
