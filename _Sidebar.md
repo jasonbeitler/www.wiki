@@ -7,6 +7,8 @@
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)<BR>
 ## Web
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
+## Windows
+[Deny HIDS Windows](https://github.com/jasonbeitler/www/wiki/Deny-USB-HIDS-Windows<BR>
 ## Virtualization
 [Virtual Box HostOnly](https://github.com/jasonbeitler/www/wiki/Virtual-Box-Local-Host)<BR>
 [Virtual Box and OS X Guest](https://github.com/jasonbeitler/www/wiki/OS-X-in-VirtualBox-on-OS-X)<BR>
