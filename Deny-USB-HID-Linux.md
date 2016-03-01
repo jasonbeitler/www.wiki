@@ -15,7 +15,11 @@
   * In a domain environment it will just lock your account.
 
 ## Linux
-This one is a little more in-depth and requires knowledge of CLI in Linux. This was tested on Ubuntu 12.04 / 14.04 Debian 7 “Wheezy” / Debian 8 “Jessie”. I did not test this on CentOS as I typically use CentOS for Servers and they are in a secure area. So much less worried about rouge USB devices.
+This one is a little more in-depth and requires knowledge of CLI in Linux. This was tested on 
+* Ubuntu 12.04 / 14.04 
+* Debian 7 “Wheezy” / Debian 8 “Jessie”.
+
+I did not test this on CentOS as I typically use CentOS for Servers and they are in a secure area. So much less worried about rouge USB devices.
 
 I am going to use the method of deny all add trusted devices via UDEV. In theory you could allow any thing with the same vendor ID, but that could get sketchy.
 
