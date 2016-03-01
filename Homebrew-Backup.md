@@ -10,6 +10,6 @@ Next open cron
 * `crontab -e`
 
 Paste the following
-* 00 14,16,20,22 * * * /usr/local/bin/brew list > /path_to_txt_File/Brew.txt
+* `00 14,16,20,22 * * * /usr/local/bin/brew list > ~Library/Mobile\Documents/com~apple~CloudDocs/BrewList.txt`
 
-That is about it, now you have a backup of the installed formulas and a quick way to cleanup old formulas.
+That is about it, now you have a backup of the installed formulas in Cloud Drive and a quick way to cleanup old formulas.
