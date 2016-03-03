@@ -1,6 +1,6 @@
 FileVault: The Proper Way
 
-How It Works (Typical FileVault)
+## How It Works (Typical FileVault)
 
 When you first install OS X you will need to open System Preferences > Security & Privacy > FileVault to enable it. It will give you a recovery key that you will need to keep – do not allow Apple to save a copy of this key. It will require you to reboot the system for it to take effect; make sure you do not let you machine sleep or turn off until the encryption is done.
 
@@ -14,18 +14,19 @@ Better Way to FileVault
 
 This method works for all Versions of OS X running FileVault2.
 
-Method for new Machine
+## Method for new Machine
 
 * When you get the machine boot to recovery (boot holding Command + R)
 * Choose Disk Utility
 * Choose the HDD and Format it with Journaled + Encryption (Choose a strong password at least 25 Char)
+  * Note if your machine came with 10.11 or higher you might have to wipe the drive before you can encrypt the drive
 * Once it has completed formatting the drive do a fresh install of the OS
 
 What I do not like about this method
 
 You do not get a recovery key for this method. So if you forget your boot password, you have lost the contents of your drive. (Well you could always brute force the password using crowbar) In reality you should not be setting a boot password that is too complicated for you to remember, but in a perfect world we would not have to worry about security.
 
-Method for cloning a machine
+## Method for cloning a machine
 
 * Put new drive into the Mac
 * Boot to recovery mode (boot holding Command + R)
@@ -34,3 +35,12 @@ Method for cloning a machine
 * Once completed go back to Disk Utility
 * When Disk Utility opens, you’ll want to select your source. This is the hard drive you want to clone and/or backup. After you have a source, select the Destination. This is the hard drive; you want to save the backup image to.
 * Click Restore and you’ll end up with a perfect copy of your hard drive.
+
+## Method for TM Restore
+
+* Boot to recovery (boot holding Command + R)
+* Open Disk Utility
+* Wipe current install
+* Wipe again this time using Journaled + Encryption
+* Reinstall OS X
+* After install during setup, restore from TM Backup
