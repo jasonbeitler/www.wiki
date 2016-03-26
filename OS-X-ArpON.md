@@ -1,6 +1,6 @@
 ### WAIT
 
-It looks like Brew has moved this to boneyard due to version 3.0 being dropped. Once they add it back to brew I will update this.
+It looks like Brew has moved this to boneyard due to version 3.0 being dropped and not yet compatable with OS X. Once they add it back to brew I will update this.
 
 ### End Wait
 
