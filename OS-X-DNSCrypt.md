@@ -2,7 +2,7 @@ Setting up DNSCrypt
 
 I will assume you already have brew for OS X installed.
 
-1. `$brew install dnscrypt-proxy`<BR>
+1. `$brew install dnscrypt-proxy --with-plugins`<BR>
 2. `$sudo cp -fv /usr/local/opt/dnscrypt-proxy/*.plist /Library/LaunchDaemons`<BR>
 3. `$sudo chown root /Library/LaunchDaemons/homebrew.mxcl.dnscrypt-proxy.plist`<BR>
 4. `$sudo vim +15 /Library/LaunchDaemons/homebrew.mxcl.dnscrypt-proxy.plist`<BR>
