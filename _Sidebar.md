@@ -9,6 +9,8 @@
 [Deny USB HID Linux](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Linux)<BR>
 ## Web
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
+## Cross Platform
+[SpeedTest CLI] (https://github.com/jasonbeitler/www/wiki/SpeedTest-from-CLI)<BR>
 ## Windows
 [Deny USB HID Windows](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Windows)<BR>
 ## Virtualization
