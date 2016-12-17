@@ -12,4 +12,4 @@ If you like speediest.net but don't like the fact you have to use a browser. You
    This will run a speedtest against Vodacom Mozambique
 
 # Works With?
-This will work on any OS that supports pip
+This will work on any OS that supports pip. You can also find more info on their GitHub Page [https://github.com/sivel/speedtest-cli](https://github.com/sivel/speedtest-cli)
