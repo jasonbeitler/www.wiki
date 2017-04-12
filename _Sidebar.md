@@ -3,7 +3,7 @@
 [Brew Backup](https://github.com/jasonbeitler/www/wiki/Homebrew-Backup)<BR>
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/OS-X-DNSCrypt)<BR>
 [FileVault](https://github.com/jasonbeitler/www/wiki/FileVault-OS-X)<BR>
-[PF_Rules] (https://github.com/jasonbeitler/pf_rules) <BR>
+[PF Rules](https://github.com/jasonbeitler/pf_rules) <BR>
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)<BR>
