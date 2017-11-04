@@ -188,7 +188,79 @@ Now change the Document Root
 
 Once you have a legit cert or a self signed cert you can modify the SSLCertificateFile and SSLCertificateKeyFile to match your new certs. 
 
+Fix php so it does not show any info
+
+    sudo vim /etc/php.ini
+
+Edit the following
+
+    expose_php = Off
+
 Restart Apache
 
     sudo systemctl restart httpd.service
 
+
+## Fixing phpVirtualBox
+I mentioned this earlier, phpVirtualBox does not work with 5.2 out of the box. So we get to fix that as well.. Here we go.
+
+Unzip the SDK we pulled down earlier
+    
+    unzip VirtualBoxSDK-5.2.0-118431.zip
+
+Edit Version Number on phpVirtualBox
+
+     sudo vim /var/www/html/phpvirtualbox/endpoints/lib/config.php
+
+Change the following
+
+    ('PHPVBOX_VER', '5.2-0')
+
+Copy the following files
+
+    sudo cp sdk/bindings/webservice/vboxweb.wsdl /var/www/html/phpvirtualbox/endpoints/lib/vboxweb-5.2.wsdl
+    sudo cp sdk/bindings/webservice/vboxwebService.wsdl /var/www/html/phpvirtualbox/endpoints/lib/vboxwebService-5.2.wsdl
+
+Edit the vboxwebService-5.2.wsdl
+
+    sudo vim /var/www/html/phpvirtualbox/endpoints/lib/vboxwebService-5.2.wsdl
+
+Change the following
+
+    <import location="vboxweb-5.2.wsdl" namespace="http://www.virtualbox.org/"/>
+
+Restart vboxweb and apache
+
+    systemctl restart vboxweb-service && systemctl restart httpd.service
+
+That was pretty painless. However this might have to happen when VBox updates. I am not sure just yet as there has not been an update from 5.2.0 just yet. I will update this when there is an update. 
+
+## Console Access to VMs
+So phpVirtualBox wants to use Flash for console access. I don't know about you, but I don't keep flash installed on my machine. There is a pretty easy trick to get around this.
+
+Browse to https://MachineIP/
+Login with default creds
+admin / admin 
+CHANGE THIS ASAP
+
+Now when you create a VM or have a running VM you will see the "Display" section. You can enable "console access" from there settings. Remember those ports 9000:9100 we added to IPTables earlier? We are about to use those. 
+
+Things to keep in mind here. If you have more than one console enabled at a time you will need to use the appropriate port (9000, 9001, etc). This port is also un-authnicated so I would not leave it on all the time, disable it when you are not using it!
+
+On macOS just install RDesktop
+
+     brew install rdesktop
+
+Then to connect
+
+    rdesktop machineip:9000 (or whatever port)
+
+On Windows you can use RDP
+
+    machineip:9000 (or whatever port)
+
+On Linux you can use any RDP tool. I don't use Linux with a GUI to often so I am not sure which one is the best. Bur the connection will just like Win and macOS
+
+    machineip:9000 (or whatever port)
+
+That is about it. Enjoy using Virtual Box on a headless machine. 
