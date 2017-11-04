@@ -24,8 +24,7 @@ Now disable services / enable services
      sudo systemctl disable postfix.service firewall.service 
 
      sudo systemctl enable ip6tables.services iptables.services 
-<BR>
-<BR>
+
 Setup iptables
 
      sudo vim /etc/sysconfig/ip6tables 
@@ -33,11 +32,8 @@ Setup iptables
 If you are not using IPv6 remove the line allowing port 22 and add the following line.
 
      -A FORWARD -j REJECT --reject-with icmp6-adm-prohibited 
-
      -A INPUT -j DROP
-
      COMMIT 
-<BR>
 
 Now let's setup IPv4 Tables
 
