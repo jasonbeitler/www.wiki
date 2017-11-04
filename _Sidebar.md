@@ -19,3 +19,4 @@
 [Citrix Xen vdi-uuid Mapping](https://github.com/jasonbeitler/www/wiki/Citrix-Xen-Recover-VDI-UUID)
 [Virtual Box HostOnly](https://github.com/jasonbeitler/www/wiki/Virtual-Box-Local-Host)<BR>
 [Virtual Box and OS X Guest](https://github.com/jasonbeitler/www/wiki/OS-X-in-VirtualBox-on-OS-X)<BR>
+[Virtual Box headless with phpVirtualBox](https://github.com/jasonbeitler/www/wiki/Virtual-Box-Headless)<BR>
