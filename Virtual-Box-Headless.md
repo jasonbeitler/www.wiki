@@ -1,4 +1,4 @@
-## Virtual Box Headless (Work in progress)
+## Virtual Box Headless
 
 This will give you the proper run down on how to configure Virtual Box on a headless machine with phpVirtualBox. I have seen many posts and they all miss parts and or don't cover SSL and worst of all tell you to disable SELinux / Firewall. That is just laziness. So enjoy.. 
 
