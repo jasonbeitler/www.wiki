@@ -132,7 +132,7 @@ Set the user to manage VBOXWEB
 
 Add the line
 
-    VBOXWEB_USER=sk_vuser
+    VBOXWEB_USER=vboxuser
 
 Now let's sort out SELinux before it starts throwing a fit.
 
@@ -259,7 +259,7 @@ On Windows you can use RDP
 
     machineip:9000 (or whatever port)
 
-On Linux you can use any RDP tool. I don't use Linux with a GUI to often so I am not sure which one is the best. Bur the connection will just like Win and macOS
+On Linux you can use any RDP tool. I don't use Linux with a GUI to often so I am not sure which one is the best. The connection will just like Win and macOS
 
     machineip:9000 (or whatever port)
 
