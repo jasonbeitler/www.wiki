@@ -97,6 +97,11 @@ Fist find the newest version from [VirtualBox.org](https://www.virtualbox.org/wi
     wget "Url of the latest Extension Pack"
     sudo VBoxManage extpack install "Name of the Extension Pack"
 
+When there is an update to Virtual Box you will need to update the extension pack
+
+    wget "Url of the latest Extension Pack"
+    sudo VBoxManage extpack install --replace "Name of the Extension Pack"
+
 From here you can start crating machines from the CLI. Again I am not going to cover this here as it is well documented. Let's move on to phpVirtualBox install. 
 
 ## phpVirtualBox Install
@@ -247,19 +252,21 @@ Now when you create a VM or have a running VM you will see the "Display" section
 
 Things to keep in mind here. If you have more than one console enabled at a time you will need to use the appropriate port (9000, 9001, etc). This port is also un-authnicated so I would not leave it on all the time, disable it when you are not using it!
 
-On macOS just install RDesktop
+**On macOS** just install RDesktop
 
-     brew install rdesktop
+     brew install freerdp
 
 Then to connect
 
-    rdesktop machineip:9000 (or whatever port)
+     xfreerdp machineip:9000 (or whatever port)
 
-On Windows you can use RDP
+You can also use the MS RDP App (from the App Store) if you have it installed.
+
+**On Windows** you can use RDP
 
     machineip:9000 (or whatever port)
 
-On Linux you can use any RDP tool. I don't use Linux with a GUI to often so I am not sure which one is the best. The connection will just like Win and macOS
+**On Linux** you can use any RDP tool. I don't use Linux with a GUI to often so I am not sure which one is the best. The connection will just like Win and macOS
 
     machineip:9000 (or whatever port)
 
