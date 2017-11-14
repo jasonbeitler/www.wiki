@@ -2,6 +2,10 @@
 
 This will give you the proper run down on how to configure Virtual Box on a headless machine with phpVirtualBox. I have seen many posts and they all miss parts and or don't cover SSL and worst of all tell you to disable SELinux / Firewall. That is just laziness. So enjoy.. 
 
+## Rational
+
+You might be asking, why not use ESX, Xen or KVM? To be honest I am lazy. I use Virtual Box on my laptop and if I want to move a VM from my laptop to the server, I just move it. There is no need for export / import ova / ovf's. You just move the "machine name" directory over, change network settings and boot. Done and done. 
+
 # OS Setup
 First you will need a minimal install of CentOS 7 x64. This can be on almost any physical hardware, but you will want to make sure you have enough CPU, RAM and DiskSpace to run VMs.
 
