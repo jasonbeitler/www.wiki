@@ -244,6 +244,9 @@ Restart vboxweb and apache
 
 That was pretty painless. However this might have to happen when VBox updates. I am not sure just yet as there has not been an update from 5.2.0 just yet. I will update this when there is an update. 
 
+** Update **
+Point releases seem to be fine, you will only have to redo the SDK stuff on major releases (5.3.x, 5.4.x,etc). One thing I did find, it would not let me update with the VMs paused. You have to shutdown to upgrade. 
+
 ## Console Access to VMs
 So phpVirtualBox wants to use Flash for console access. I don't know about you, but I don't keep flash installed on my machine. There is a pretty easy trick to get around this.
 
