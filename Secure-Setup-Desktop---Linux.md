@@ -1,6 +1,6 @@
 ### Preface
 
-This is just a quick run down of how to setup a secure desktop and or laptop. I will be using Fedora as the example, however this should work with and Debian base build with some slight modifications to commands.
+This is just a quick run down of how to setup a secure desktop and or laptop. I will be using Fedora as the example, however this should work with any Debian base build with some slight modifications to commands.
 
 # Install
 
