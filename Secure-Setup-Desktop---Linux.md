@@ -4,7 +4,7 @@ This is just a quick run down of how to setup a secure desktop and or laptop. I 
 
 # Install
 
-The first this you will want is a fresh install using LUKS (or FDE). There are an overwhelming number of posts on how to do this. Keep in mind  you want to encrypt SWAP space too. 
+The first thing you will want is a fresh install using LUKS (or FDE). There are an overwhelming number of posts on how to do this. Keep in mind  you want to encrypt SWAP space too. 
 
 After you have a  fresh install with LUKS enabled you will want to create a temp user. 
 
@@ -202,5 +202,24 @@ Add the following
 To activate this with out a reboot.
 
     $sudo sysctl -p
+
+Let's setup the login screen to hide users / block users.
+
+    $sudo vim /etc/ldxe/lxdm.conf
+
+Change the following
+
+    ## if disable the user list control at greeter
+    disable=1
+
+    ## blacklist user
+    black= guest
+
+Also add any user you dont want to login under the block section. 
+
+You can also change the login wallpaper here if you want. Be sure the wallpaper is NOT in your home dir of it will not work. Your home dir will not be decrypted until you login. 
+
+    ## background of the greeter
+    bg=/path/to/wallpaper.jpg/.png
 
 More to come stay tuned.  
