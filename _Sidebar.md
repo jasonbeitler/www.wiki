@@ -10,6 +10,7 @@
 [DNSCrypt](https://github.com/jasonbeitler/www/wiki/Linux-DNSCrypt)<BR>
 [Deny USB HID Linux](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Linux)<BR>
 [iptables](https://github.com/jasonbeitler/iptables)<BR>
+[Secure Desktop](https://github.com/jasonbeitler/www/wiki/Secure-Setup-Desktop---Linux)<BR>
 ## Web
 [Solr](https://github.com/jasonbeitler/www/wiki/Solr)
 ## Cross Platform
