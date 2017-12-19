@@ -52,7 +52,13 @@ I would make this a very long secure password as it does drop the sha256 blob in
 
 # Locking down the OS
 
-Setup IPtables
+**DNSCrypt**
+
+I am not going to go into grave detail here, there is already a very very nice installer for this. You can find it here [DNSCrypt Installer](https://github.com/simonclausen/dnscrypt-autoinstall) 
+
+I will add I am using d0wn-is-ns1 and d0wn-is-ns2 for the resolvers and those are the trusted IPs for iptables below. 
+
+**Setup IPtables**
 
     $sudo dnf -y install iptables-services
     $sudo systemctl disable firewalld
@@ -88,8 +94,8 @@ Now replace /etc/sysconfig/iptables with the following * change the DNS entries 
     #Log and drop everything else
     -A INPUT -j DROP
     -A INPUT -j REJECT --reject-with icmp-host-prohibited
-    -A OUTPUT -s 84.200.69.80/32 -p udp -m udp --sport 53 -j ACCEPT
-    -A OUTPUT -s 84.200.70.40/32 -p udp -m udp --sport 53 -j ACCEPT
+    -A OUTPUT -s 37.235.49.61/32 -p udp -m udp --sport 53 -j ACCEPT
+    -A OUTPUT -s 93.95.226.165/32 -p udp -m udp --sport 53 -j ACCEPT
     -A OUTPUT -s 17.253.54.253/32 -p udp -m udp --sport 123 -j ACCEPT
     -A OUTPUT -s 17.253.54.125/32 -p udp -m udp --sport 123 -j ACCEPT
     -A OUTPUT -s 17.253.14.253/32 -p udp -m udp --sport 123 -j ACCEPT
@@ -126,7 +132,7 @@ Restart ip6tables with out rebooting
 
     $sudo systemctl restart ip6tables-services
 
-Change NTP pool
+**Change NTP pool**
 
     $sudo vim /etc/ntp.conf
 
@@ -136,7 +142,7 @@ Change pool something to the following
 
 This will match the iptables settings. 
 
-Restrict root access
+**Restrict root access**
 
     $sudo echo "tty1" > /etc/securetty
     $sudo chmod 700 /root
@@ -156,7 +162,7 @@ If you will not be using Wifi * if you plan on using wifi do not run this *
 
      $sudo for i in $(find /lib/modules/`uname -r`/kernel/drivers/net/wireless -name "*.ko" -type f) ; do echo blacklist $i >> /etc/modprobe.d/blacklist-wireless ; done
 
-Systcl lockdown
+**Systcl lockdown**
 
      $sudo vim /etc/sysctl.conf
 
@@ -204,4 +210,111 @@ You can also change the login wallpaper here if you want. Be sure the wallpaper 
     ## background of the greeter
     bg=/path/to/wallpaper.jpg/.png
 
-More to come stay tuned.  
+**MacSpoofing**
+
+This is something you will need to decide if you really want it. If you or your employer rely on Mac Filtering, this might not be the best option for you. However I will show you how to randomly change your MacAddress on boot and on the fly. 
+
+Changing on reboots 
+
+I am sure I get some emails about this one, but I use NetworkManager. It works well enough and it allows you make this setting really easy. 
+
+    Right Click the Network Manager on your dock and go to properties.
+    Pick your Wifi and or Wired Connection and edit
+    Under Ethernet change "Cloned MAC address = Random"
+
+Done, now on every boot you will have a random MacAddress.
+
+Okay now on the fly. This is helpful when you have to use those "free wifi" and then after X time they try to charge you. Most of those blacklist you by mac address, so you can just change you mac address and connect again. Shh don't tell them I told you this, they might be pissed. 
+
+    $sudo dnf -y install macchanger
+    $sudo ifdown wlan0 #or whatever your card is
+    $sudo macchanger -r wlan0
+    $sudo ifup wlan0
+
+Bonus for the extra paranoid
+
+You can also set this to change every time you change Networks.
+
+    $sudo vim /etc/sysconfig/network-scripts/ifup-post
+    
+At the bottom just above exit 0 add
+
+    macchanger -r ${DEVICE}
+
+
+**Hosts File**
+
+There is a pretty comprehensive tool for this, you can find details on how to set it up here [hosts setup](https://github.com/StevenBlack/hosts)
+
+As I really am not a fan of having to manually update this, there are some steps to automate this.
+
+    $vim ~/.update_Hosts.sh
+
+Add the following
+
+    #!/bin/bash
+
+    cd /path/to/gitrepo
+    git pull
+    python updateHostsFile.py --auto --replace --ip 0.0.0.0 --extensions fakenrews #plus any other extensions you want to add
+
+Save and exit the file, then run
+
+    $chmod +x ~/.update_Hosts.sh
+
+Now setup a cronjob for this
+
+    $crontab -e 
+
+Add the following - this will update the hosts file every 10 days @ 1000 hours
+
+    00 10 1,10,20,30 * * /home/username/.update_Hosts.sh
+
+Now we need to move the hosts file into place and clear the cache.
+
+    $vim ~/.move_hosts.sh
+
+Add the following
+
+    #!/bin/bash
+    
+    cp /home/username/hosts/hosts /etc/hosts
+    systemctl restart NetworkManager.service
+
+Save and exit the file. The run the following
+
+    $chmod +x move_hosts.sh
+
+Now one more cron job
+
+    $sudo crontab -e
+
+Add the following
+
+    30 10 1,10,20,30 * * /home/username/.move_hosts.sh
+
+This will move the hosts file updated @ 1000 to the working hosts file @ 1030 and restart NetWork Manager to clear the cache. 
+    
+**OpenSnitch**
+
+For those that have used Little Snitch on macOS you will know how amazing the tool is. Sadly there is not much for automated version for Linux. You can always poke at iptables, but that could take to long. 
+
+There is a very young tool named [OpenSnitch](https://github.com/evilsocket/opensnitch) I will warn it is very young and done require to run as root, plus there is not a way to start on boot. So use at your own risk, but do check back and see if they have fixed some of those issues. 
+
+**Fun Tools**
+
+**Conky **
+
+Conky is a desktop monitor. It will watch just about anything you want on the system (Network, CPU, Ram, Weather, temperature, etc.). There are some very cool pre-built Conky [themes](https://duckduckgo.com/?q=conky+themes&t=osx&ia=web) and you can roll your own. 
+
+Once you find what you want or have you own working you will want to start when you are logged in. 
+
+    $vim ~/.config/lxsession/LXDE/autostart
+
+Then add the following
+
+    @conky -c /path/to/conkyrc
+
+Log out and log back in and Conky will be started.
+
+I am sure I am missing something, but I will add new items as I find them / remember what I forgot. 
