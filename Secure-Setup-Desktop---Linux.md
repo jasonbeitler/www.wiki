@@ -4,6 +4,8 @@ This is just a quick run down of how to setup a secure desktop and or laptop. I 
 
 I used the Fedora Spin for LXDE for this walkthrough. LDXE is a very light weight GUI that can be customised to fit any needs. You can find the installer here [Fedora Spin LXDE](https://spins.fedoraproject.org/en/lxde/)
 
+If you are not as familiar with Linux or just want to test this setup before you try on a live machine. Keep in mind you can always test in a VirtualMachine like [VirtualBox](https://www.virtualbox.org) 
+
 # Install
 
 The first thing you will want is a fresh install using LUKS (or FDE). There are an overwhelming number of posts on how to do this. Keep in mind  you want to encrypt SWAP space too. 
