@@ -2,6 +2,8 @@
 
 This is just a quick run down of how to setup a secure desktop and or laptop. I will be using Fedora as the example, however this should work with any Debian base build with some slight modifications to commands.
 
+I used the Fedora Spin for LXDE for this walkthrough. LDXE is a very light weight GUI that can be customised to fit any needs. You can find the installer here [Fedora Spin LXDE](https://spins.fedoraproject.org/en/lxde/)
+
 # Install
 
 The first thing you will want is a fresh install using LUKS (or FDE). There are an overwhelming number of posts on how to do this. Keep in mind  you want to encrypt SWAP space too. 
@@ -222,7 +224,7 @@ I am sure I get some emails about this one, but I use NetworkManager. It works w
     Pick your Wifi and or Wired Connection and edit
     Under Ethernet change "Cloned MAC address = Random"
 
-Done, now on every boot you will have a random MacAddress.
+Done, now on every boot / change networks you will have a random MacAddress.
 
 Okay now on the fly. This is helpful when you have to use those "free wifi" and then after X time they try to charge you. Most of those blacklist you by mac address, so you can just change you mac address and connect again. Shh don't tell them I told you this, they might be pissed. 
 
@@ -230,16 +232,6 @@ Okay now on the fly. This is helpful when you have to use those "free wifi" and 
     $sudo ifdown wlan0 #or whatever your card is
     $sudo macchanger -r wlan0
     $sudo ifup wlan0
-
-Bonus for the extra paranoid
-
-You can also set this to change every time you change Networks.
-
-    $sudo vim /etc/sysconfig/network-scripts/ifup-post
-    
-At the bottom just above exit 0 add
-
-    macchanger -r ${DEVICE}
 
 
 **Hosts File**
