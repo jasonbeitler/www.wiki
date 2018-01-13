@@ -4,3 +4,7 @@ I looked at some other blogs and wiki's, but didn't really like any of them. Thi
 
 
 ## Blog over there -->
+
+### Latest Posts
+[Virtual Box and OS X Guest](https://github.com/jasonbeitler/www/wiki/OS-X-in-VirtualBox-on-OS-X)<BR>
+[Secure Desktop](https://github.com/jasonbeitler/www/wiki/Secure-Setup-Desktop---Linux)<BR>
