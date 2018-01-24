@@ -299,7 +299,7 @@ There is a very young tool named [OpenSnitch](https://github.com/evilsocket/open
 
 **Conky **
 
-Conky is a desktop monitor. It will watch just about anything you want on the system (Network, CPU, Ram, Weather, temperature, etc.). There are some very cool pre-built Conky [themes](https://duckduckgo.com/?q=conky+themes&t=osx&ia=web) and you can roll your own. 
+Conky is a desktop monitor. It will watch just about anything you want on the system (Network, CPU, Ram, Weather, temperature, etc.). There are some very cool pre-built Conky [themes](https://duckduckgo.com/?q=conky+themes&t=osx&ia=web) and you can roll your own. I also posed one to get you started [conkyrc](https://github.com/jasonbeitler/conkyrc/tree/master)
 
 Once you find what you want or have you own working you will want to start when you are logged in. 
 
