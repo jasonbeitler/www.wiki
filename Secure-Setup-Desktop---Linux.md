@@ -322,9 +322,9 @@ For those that have used Little Snitch on macOS you will know how amazing the to
 
 There is a very young tool named [OpenSnitch](https://github.com/evilsocket/opensnitch) I will warn it is very young and done require to run as root, plus there is not a way to start on boot. So use at your own risk, but do check back and see if they have fixed some of those issues. 
 
-**Fun Tools**
+# Fun Tools
 
-**Conky **
+### Conky
 
 Conky is a desktop monitor. It will watch just about anything you want on the system (Network, CPU, Ram, Weather, temperature, etc.). There are some very cool pre-built Conky [themes](https://duckduckgo.com/?q=conky+themes&t=osx&ia=web) and you can roll your own. I also posed one to get you started [conkyrc](https://github.com/jasonbeitler/conkyrc/tree/master)
 
