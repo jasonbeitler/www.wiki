@@ -190,6 +190,33 @@ Add the following
     net.ipv4.conf.all.rp_filter = 1
     net.ipv4.conf.default.rp_filter = 1
     net.ipv4.tcp_timestamps = 0
+    net.ipv6.conf.all.accept_ra = 0
+    net.ipv6.conf.default.accept_ra = 0
+    net.ipv6.conf.all.use_tempaddr = 2
+    net.ipv6.conf.default.use_tempaddr = 2
+    net.ipv6.route.gc_elasticity = 9
+    net.ipv6.route.gc_interval = 30
+    net.ipv6.route.gc_min_interval = 0
+    net.ipv6.route.gc_min_interval_ms = 500
+    net.ipv6.route.gc_thresh = 1024
+    net.ipv6.route.gc_timeout = 60
+    net.ipv6.route.max_size = 4096
+    net.ipv6.route.min_adv_mss = 1220
+    net.ipv6.route.mtu_expires = 600
+    net.ipv6.ip6frag_high_thresh = 4194304
+    net.ipv6.ip6frag_low_thresh = 3145728
+    net.ipv6.ip6frag_secret_interval = 600
+    net.ipv6.ip6frag_time = 60
+    net.ipv6.flowlabel_consistency = 1
+    net.ipv6.flowlabel_state_ranges = 1
+    net.ipv6.icmp.ratelimit = 1000
+    net.ipv6.conf.default.router_solicitations = 0
+    net.ipv6.conf.default.accept_ra_rtr_pref = 0
+    net.ipv6.conf.default.accept_ra_pinfo = 0
+    net.ipv6.conf.default.accept_ra_defrtr = 0
+    net.ipv6.conf.default.autoconf = 0
+    net.ipv6.conf.default.dad_transmits = 0
+    net.ipv6.conf.default.max_addresses = 1
 
 To activate this with out a reboot.
 
