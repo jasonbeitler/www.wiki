@@ -19,7 +19,7 @@ After you have a  fresh install with LUKS enabled you will want to create a temp
 Logout and login as the temp user (test).
 
 ## Side note
- We are going to setup and encrypted home directory, inside the LUKS drive. You might ask why? The simple answer is "because we can". This will mean you have a LUKS drive + personal data is encrypted with a separate key. If your laptop is stolen and or take (you know who I mean), they will need to crack multiple passwords before obtaining your data. Win win win... Anyway back to the show. 
+ We are going to setup an encrypted home directory, inside the LUKS drive. You might ask why? The simple answer is "because we can". This will mean you have a LUKS drive + personal data is encrypted with a separate key. If your laptop is stolen and or take (you know who I mean), they will need to crack multiple passwords before obtaining your data. Win win win... Anyway back to the show. 
 
 Now that you have logged in as the temp user (test) we need to install some things.
 
