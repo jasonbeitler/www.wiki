@@ -68,7 +68,7 @@ I will add I am using d0wn-is-ns1 and d0wn-is-ns2 for the resolvers and those ar
     $sudo systemctl disable firewalld
     $sudo systemctl enable iptables-services ip6tables-services
 
-Now replace /etc/sysconfig/iptables with the following * change the DNS entries to what you use. If you are on a corporate laptop add the VPN DNS servers or you will be able access internal systems. * You will also need to change the NTP server to match iptables or change iptables. 
+Now replace /etc/sysconfig/iptables with the following * change the DNS entries to what you use. If you are on a corporate laptop add the VPN DNS servers or you will not be able access internal systems. * You will also need to change the NTP server to match iptables or change iptables. 
 
     #Drop anything we aren't explicitly allowing. All outbound traffic is okay
     *filter
