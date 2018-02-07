@@ -247,7 +247,7 @@ This is something you will need to decide if you really want it. If you or your 
 
 Changing on reboots 
 
-I am sure I get some emails about this one, but I use NetworkManager. It works well enough and it allows you make this setting really easy. 
+I am sure I will get some emails about this one, but I use NetworkManager. It works well enough and it allows you make this setting really easy. 
 
     Right Click the Network Manager on your dock and go to properties.
     Pick your Wifi and or Wired Connection and edit
