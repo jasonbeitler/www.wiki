@@ -318,9 +318,9 @@ This will move the hosts file updated @ 1000 to the working hosts file @ 1030 an
     
 **OpenSnitch**
 
-For those that have used Little Snitch on macOS you will know how amazing the tool is. Sadly there is not much for automated version for Linux. You can always poke at iptables, but that could take to long. 
+For those that have used Little Snitch on macOS you will know how amazing the tool is. Sadly there are not many options for Linux. You can always poke at iptables, but that could take to long. 
 
-There is a very young tool named [OpenSnitch](https://github.com/evilsocket/opensnitch) I will warn it is very young and done require to run as root, plus there is not a way to start on boot. So use at your own risk, but do check back and see if they have fixed some of those issues. 
+There is a very young tool named [OpenSnitch](https://github.com/evilsocket/opensnitch) I will warn it is very young and does require to run as root, plus there is not a way to start on boot. So use at your own risk, but do check back and see if they have fixed some of those issues. 
 
 # Fun Tools
 
@@ -328,7 +328,7 @@ There is a very young tool named [OpenSnitch](https://github.com/evilsocket/open
 
 Conky is a desktop monitor. It will watch just about anything you want on the system (Network, CPU, Ram, Weather, temperature, etc.). There are some very cool pre-built Conky [themes](https://duckduckgo.com/?q=conky+themes&t=osx&ia=web) and you can roll your own. I also posed one to get you started [conkyrc](https://github.com/jasonbeitler/conkyrc/tree/master)
 
-Once you find what you want or have you own working you will want to start when you are logged in. 
+Once you find what you want or have your own working you will want to start when you login. 
 
     $vim ~/.config/lxsession/LXDE/autostart
 
@@ -336,6 +336,6 @@ Then add the following
 
     @conky -c /path/to/conkyrc
 
-Log out and log back in and Conky will be started.
+Logout and log back in and Conky will be started.
 
 I am sure I am missing something, but I will add new items as I find them / remember what I forgot. 
