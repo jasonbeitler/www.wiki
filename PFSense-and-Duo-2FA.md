@@ -187,7 +187,7 @@ This will prevent ssh if there is no internet. If this is not acceptable to you,
 
 ## This part will more than likely need to be redone after a major release, again point releases have been fine so far.
 
-Typically you would just edit /etc/ssh/sshd/config and be on your way. However PFSense auto generates the sshd_config file on boot. So you have to modify that file so this change will keep on reboots. **Note** I am using the Duo_Login method here as the pam option just gave me too much grief. Mostly because the LDAP users are not local users on the machine. 
+Typically you would just edit /etc/ssh/sshd_config and be on your way. However PFSense auto generates the sshd_config file on boot. So you have to modify that file so this change will keep on reboots. **Note** I am using the Duo_Login method here as the pam option just gave me too much grief. Mostly because the LDAP users are not local users on the machine. 
 
 So we edit a file. 
 
