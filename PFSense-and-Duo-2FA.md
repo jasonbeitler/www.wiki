@@ -71,10 +71,10 @@ That will just tell you if you are getting errors between Duo Proxy and AD.
 
 On PFSense
 
-   Diagnostics > Authentication
-   Authentication Server - LDAP
-   Username - AD User
-   Password - AD User password
+    Diagnostics > Authentication
+    Authentication Server - LDAP
+    Username - AD User
+    Password - AD User password
 
 You should get an auto push to your phone for Duo so you can approve the login. If not look at the tail log on the Duo Proxy server for errors.
 
@@ -141,7 +141,7 @@ To
 
 Last one
 
-    $sudo /etc/pkg/FreeBSD.conf
+    $sudo vim /etc/pkg/FreeBSD.conf
 
 And Change
 
