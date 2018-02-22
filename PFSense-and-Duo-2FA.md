@@ -89,6 +89,7 @@ Now back to PFSense to create the group, if you skip this step your LDAP users w
     Group Name - The same name of your AD Group
     Scope - Remote
     Group Membership - admin
+    Assigned Privileges - if they are admins you have to add everything.
     Save
 
 The group membership you can change to whatever you like. Mine is admin because this will be my "everyday use admin account". You can also setup user for readonly, just specific sections of PFSense, etc.
@@ -109,7 +110,7 @@ All that is left is to logout of you admin account and try to auth with an LDAP 
 
 This section is a bit of a pain and does require some knowledge of *nix CLI. 
 
-**Note** Before you begin, be sure you add LDAP users ssh keys to the server or they will not be able to auth.
+**Note** Before you begin, if you have ssh keys enabled make sure you upload LDAP users ssh keys.
 
 To start PFSense does not have all the FreeBSD repos enabled so we have to enable them to install Duo_Unix. So first we will ssh to the machine.
 
