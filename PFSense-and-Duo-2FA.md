@@ -1,18 +1,18 @@
 # Preface
 
-I will start by saying, I am 99% sure some of this will break on a major upgrade of PFSense. So far the point releases have been. Fear not I will note which sections so you can fix easily later. I will also update this post in the event it does not break on a major release. 
+I will start by saying, I am 99% sure some of this will break on a major upgrade of PFSense. So far the point releases have been fine. Fear not I will note which sections so you can fix easily later. I will also update this post in the event it does not break on a major release. 
 
 Now on with the show. 
 
 ### Assumptions
 
-For this I will assume you already have PFSense setup, some kind of LDAP (MS AD, FreeIPA, etc), a minimal Linux and or Windows Duo Proxy server setup. At some point I might post about my full setup, but this is just to get Duo working for both Web UI and ssh on PFSense. 
+For this I will assume you already have PFSense setup, some kind of LDAP (MS AD, FreeIPA, etc), a minimal Linux and or Windows Duo Proxy server setup and a Duo account. At some point I might post about my full setup, but this is just to get Duo working for both Web UI and ssh on PFSense. 
 
 ## PFSense Web UI Duo 2FA
 
 First we need to setup the LDAP Proxy from Duo. The basic setup from Duo can be found [here](https://duo.com/docs/authproxy_reference). Once you have the proxy in place, ports allowed, etc you can configure the proxy auth. Mine is on Linux, the edit commands will be slightly different for Windows. 
 
-    $vim /opt/duoauthproxy/conf/authproxy.cfg 
+    $sudo vim /opt/duoauthproxy/conf/authproxy.cfg 
 
 Remove the default info and add the following
 
@@ -35,8 +35,8 @@ Remove the default info and add the following
 
 Then we can restart the Duo Proxy with
 
-    $systemctl restart duoauthproxy.service
-    $systemctl status duoauthproxy.service
+    $sudo systemctl restart duoauthproxy.service
+    $sudo systemctl status duoauthproxy.service
 
 If you see something like
 
@@ -65,7 +65,7 @@ You can leave the rest as the default. Next hit Save
 
 Then to test, back on the Duo Proxy machine 
 
-     $tail -f /opt/duoauthproxy/log/authproxy.log
+     $sudo tail -f /opt/duoauthproxy/log/authproxy.log
 
 That will just tell you if you are getting errors between Duo Proxy and AD. 
 
