@@ -89,7 +89,7 @@ Now back to PFSense to create the group, if you skip this step your LDAP users w
     Group Name - The same name of your AD Group
     Scope - Remote
     Group Membership - admin
-    Assigned Privileges - if they are admins you have to add everything.
+    Assigned Privileges - if they are admins you have to add "WebCfg - All pages".
     Save
 
 The group membership you can change to whatever you like. Mine is admin because this will be my "everyday use admin account". You can also setup user for readonly, just specific sections of PFSense, etc.
