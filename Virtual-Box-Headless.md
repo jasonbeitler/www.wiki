@@ -68,6 +68,13 @@ Add / edit the following. I would also setup a SSH Key for the user to be safe. 
 
     PermitRootLogin no 
 
+If you never plan on using Putty you can lock down ssh ciphers even more.
+
+    HostKeyAlgorithms ssh-ed25519-cert-v01@openssh.com,ssh-rsa-cert-v01@openssh.com,ssh-ed25519,ssh-rsa,ecdsa-sha2-nistp521-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp384
+    KexAlgorithms curve25519-sha256@libssh.org
+    MACs hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com,umac-128-etm@openssh.com
+    Ciphers aes256-ctr,aes256-gcm@openssh.com
+
 Okay time to update and reboot to apply Kernels
 
     sudo yum -y update && reboot
