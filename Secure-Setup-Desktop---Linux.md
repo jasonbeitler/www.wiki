@@ -2,6 +2,8 @@
 
 This is just a quick run down of how to setup a secure desktop and or laptop. I will be using Fedora as the example, however this should work with any Debian base build with some slight modifications to commands.
 
+This is is a baseline for securely setting up a desktop and or laptop. There are still many things you can do to make it even more secure. However for most everyday uses this will be a good start. If you want more security you can look at compiling your own kernel with only drives needed, chroot-ing environments, etc. 
+
 I used the Fedora Spin for LXDE for this walkthrough. LDXE is a very light weight GUI that can be customised to fit any needs. You can find the installer here [Fedora Spin LXDE](https://spins.fedoraproject.org/en/lxde/)
 
 If you are not as familiar with Linux or just want to test this setup before you try on a live machine. Keep in mind you can always test in a VirtualMachine like [VirtualBox](https://www.virtualbox.org) 
@@ -70,21 +72,20 @@ I will add I am using d0wn-is-ns1 and d0wn-is-ns2 for the resolvers and those ar
 
 Now replace /etc/sysconfig/iptables with the following * change the DNS entries to what you use. If you are on a corporate laptop add the VPN DNS servers or you will not be able access internal systems. * You will also need to change the NTP server to match iptables or change iptables. 
 
-    #Drop anything we aren't explicitly allowing. All outbound traffic is okay
+    #Drop anything we aren't explicitly allowing.
     *filter
     :INPUT DROP [0:0]
     :FORWARD DROP [0:0]
     :OUTPUT ACCEPT [0:0]
-    :RH-Firewall-1-INPUT - [0:0]
+    :INPUT - [0:0]
     -A INPUT -j INPUT
     -A FORWARD -j INPUT
     -A INPUT -i lo -j ACCEPT
     -A INPUT -p icmp --icmp-type echo-reply -j ACCEPT
     -A INPUT -p icmp --icmp-type destination-unreachable -j ACCEPT
     -A INPUT -p icmp --icmp-type time-exceeded -j ACCEPT
-    # Accept Pings
-    -A RH-Firewall-1-INPUT -p icmp --icmp-type echo-request -j ACCEPT
-    # Log anything on eth0 claiming it's from a local or non-routable network
+    # Drop Pings
+    -A INPUT -p icmp --icmp-type echo-request -j DROP
     # If you're using one of these local networks, remove it from the list below
     -A INPUT -s 10.0.0.0/8 -j LOG --log-prefix "IP DROP SPOOF A: "
     -A INPUT -s 172.16.0.0/12 -j LOG --log-prefix "IP DROP SPOOF B: "
@@ -94,10 +95,11 @@ Now replace /etc/sysconfig/iptables with the following * change the DNS entries 
     -A INPUT -d 127.0.0.0/8 -j LOG --log-prefix "IP DROP LOOPBACK: "
     # Accept any established connections
     -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
-    # Accept ssh traffic. Restrict this to known ips if possible.
-    #Log and drop everything else
-    -A INPUT -j DROP
+    #Drop everything else
+    -A INPUT -p tcp -j DROP
+    -A INPUT -p udp -j DROP
     -A INPUT -j REJECT --reject-with icmp-host-prohibited
+    # DNS and NTP Lockdown
     -A OUTPUT -s 37.235.49.61/32 -p udp -m udp --sport 53 -j ACCEPT
     -A OUTPUT -s 93.95.226.165/32 -p udp -m udp --sport 53 -j ACCEPT
     -A OUTPUT -s 17.253.54.253/32 -p udp -m udp --sport 123 -j ACCEPT
@@ -315,6 +317,16 @@ Add the following
     30 10 1,10,20,30 * * /home/username/.move_hosts.sh
 
 This will move the hosts file updated @ 1000 to the working hosts file @ 1030 and restart NetWork Manager to clear the cache. 
+
+**Search Engine**
+
+I know everyone loves Google, but I don't trust what they do with data collected. If you want a secure search engine look at [duckduckgo](https://duckduckgo.com) You can also set duckduckgo as the default search engine in just about every browser. 
+
+Speaking of Browsers, I would also avoid Chrome / Chromium. Stick with FireFox. 
+
+### VPN Service
+
+You never want to use a free or public Wifi. They are full of nefarious individuals looking to steal just about anything they can. The best solution to this is to use a VPN. There are many of them you can pick up just duckduckgo VPN Services. If you really want to be secure you can roll your own. I will post something about this later on and update with a link. 
     
 **OpenSnitch**
 
