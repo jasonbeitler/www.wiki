@@ -106,6 +106,10 @@ Auth Refresh time - I only left this blank because of the auto push notification
 All that is left is to logout of you admin account and try to auth with an LDAP user. At this point you have tested it a few times so it should work. If not refer to the tail on the auth proxy for errors. 
 
 
+# Heads up
+
+Anything from here down has to be redone on updates. I just upgraded from 2.4.2 to 2.4.3 and all of this stopped working. That is overly annoying and I will look into finding a better way to do this. 
+
 ## PFSense and Duo for SSH
 
 This section is a bit of a pain and does require some knowledge of *nix CLI. 
