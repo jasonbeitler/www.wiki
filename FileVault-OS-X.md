@@ -31,7 +31,7 @@ You do not get a recovery key for this method. So if you forget your boot passwo
 * Put new drive into the Mac
 * Boot to recovery mode (boot holding Command + R)
 * Choose Disk Utility
-* Choose new blank drive and Format it with Journaled + Encryption (Choose a strong at least 25 Char password)
+* Choose new blank drive and Format it with Journaled + Encryption or APFS + Encryption (Choose a strong at least 25 Char password)
 * Once completed go back to Disk Utility
 * When Disk Utility opens, you’ll want to select your source. This is the hard drive you want to clone and/or backup. After you have a source, select the Destination. This is the hard drive; you want to save the backup image to.
 * Click Restore and you’ll end up with a perfect copy of your hard drive.
@@ -41,6 +41,6 @@ You do not get a recovery key for this method. So if you forget your boot passwo
 * Boot to recovery (boot holding Command + R)
 * Open Disk Utility
 * Wipe current install
-* Wipe again this time using Journaled + Encryption
+* Wipe again this time using Journaled + Encryption or APFS + Encryption
 * Reinstall OS X
 * After install during setup, restore from TM Backup
