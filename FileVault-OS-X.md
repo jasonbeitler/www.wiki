@@ -18,7 +18,7 @@ This method works for all Versions of OS X running FileVault2.
 
 * When you get the machine boot to recovery (boot holding Command + R or Command + Option + R on a Retina)
 * Choose Disk Utility
-* Choose the HDD and Format it with Journaled + Encryption (Choose a strong password at least 25 Char)
+* Choose the HDD and Format it with Journaled + Encryption or APFS + Encryption (Choose a strong password at least 25 Char)
   * Note if your machine came with 10.11 or higher you might have to wipe the drive before you can encrypt the drive
 * Once it has completed formatting the drive do a fresh install of the OS
 
