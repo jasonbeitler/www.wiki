@@ -9,7 +9,6 @@
 [PMSet](https://github.com/jasonbeitler/pmset) <BR>
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
-[DNSTLS](https://github.com/jasonbeitler/www/wiki/DNSTLS)<BR>
 [Deny USB HID Linux](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Linux)<BR>
 [iptables](https://github.com/jasonbeitler/iptables)<BR>
 [Secure Desktop](https://github.com/jasonbeitler/www/wiki/Secure-Setup-Desktop---Linux)<BR>
