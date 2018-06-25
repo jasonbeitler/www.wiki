@@ -58,11 +58,10 @@ I would make this a very long secure password as it does drop the sha256 blob in
 
 # Locking down the OS
 
-**DNSCrypt**
+**DNS over TLS**
 
-I am not going to go into grave detail here, there is already a very very nice installer for this. You can find it here [DNSCrypt Installer](https://github.com/simonclausen/dnscrypt-autoinstall) 
+I am not going to go into grave detail here, I have setup a repo to make this easy. You can find it here [DNS over TLS](https://github.com/jasonbeitler/dnstls) 
 
-I will add I am using d0wn-is-ns1 and d0wn-is-ns2 for the resolvers and those are the trusted IPs for iptables below. 
 
 **Setup IPtables**
 
