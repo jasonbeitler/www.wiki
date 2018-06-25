@@ -99,8 +99,8 @@ Now replace /etc/sysconfig/iptables with the following * change the DNS entries 
     -A INPUT -p udp -j DROP
     -A INPUT -j REJECT --reject-with icmp-host-prohibited
     # DNS and NTP Lockdown
-    -A OUTPUT -s 37.235.49.61/32 -p udp -m udp --sport 53 -j ACCEPT
-    -A OUTPUT -s 93.95.226.165/32 -p udp -m udp --sport 53 -j ACCEPT
+    -A OUTPUT -s 1.1.1.1/32 -p udp -m udp --sport 53 -j ACCEPT
+    -A OUTPUT -s 1.0.0.1/32 -p udp -m udp --sport 53 -j ACCEPT
     -A OUTPUT -s 17.253.54.253/32 -p udp -m udp --sport 123 -j ACCEPT
     -A OUTPUT -s 17.253.54.125/32 -p udp -m udp --sport 123 -j ACCEPT
     -A OUTPUT -s 17.253.14.253/32 -p udp -m udp --sport 123 -j ACCEPT
