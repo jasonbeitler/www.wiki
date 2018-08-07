@@ -1,6 +1,6 @@
 ## Duo
 [PFSense](https://github.com/jasonbeitler/www/wiki/PFSense-and-Duo-2FA)<BR>
-## OS X 
+## macOS 
 [ArpON](https://github.com/jasonbeitler/www/wiki/OS-X-ArpON)<BR>
 [Brew Backup](https://github.com/jasonbeitler/www/wiki/Homebrew-Backup)<BR>
 [DNSTLS](https://github.com/jasonbeitler/dnstls)<BR>
