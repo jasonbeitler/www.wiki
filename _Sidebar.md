@@ -7,7 +7,7 @@
 [FileVault](https://github.com/jasonbeitler/www/wiki/FileVault-OS-X)<BR>
 [PF Rules](https://github.com/jasonbeitler/pf_rules) <BR>
 [PMSet](https://github.com/jasonbeitler/pmset) <BR>
-[TimeMachine](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
+[TimeMachine Fix](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
 [Deny USB HID Linux](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Linux)<BR>
