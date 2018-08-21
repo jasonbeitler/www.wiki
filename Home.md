@@ -7,6 +7,7 @@ I looked at some other blogs and wiki's, but didn't really like any of them. Thi
 
 ### Latest Posts
 [Timemachine Fix](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
+[RDP SSL](https://github.com/jasonbeitler/www/wiki/Custom-RDP-SSL-Cert)<BR>
 [DNS over TLS](https://github.com/jasonbeitler/dnstls)<BR>
 [PFSense and Duo 2FA](https://github.com/jasonbeitler/www/wiki/PFSense-and-Duo-2FA)<BR>
 [Virtual Box and OS X Guest](https://github.com/jasonbeitler/www/wiki/OS-X-in-VirtualBox-on-OS-X)<BR>
