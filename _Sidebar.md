@@ -20,6 +20,7 @@
 [SpeedTest CLI](https://github.com/jasonbeitler/www/wiki/SpeedTest-from-CLI)<BR>
 ## Windows
 [Deny USB HID Windows](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Windows)<BR>
+[RDP SSL](https://github.com/jasonbeitler/www/wiki/Custom-RDP-SSL-Cert)<BR>
 ## Virtualization
 [Citrix Xen vdi-uuid Mapping](https://github.com/jasonbeitler/www/wiki/Citrix-Xen-Recover-VDI-UUID)
 [Virtual Box HostOnly](https://github.com/jasonbeitler/www/wiki/Virtual-Box-Local-Host)<BR>
