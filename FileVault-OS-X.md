@@ -44,3 +44,4 @@ You do not get a recovery key for this method. So if you forget your boot passwo
 * Wipe again this time using Journaled + Encryption or APFS + Encryption
 * Reinstall OS X
 * After install during setup, restore from TM Backup
+* Once completed, be aware you will need to re-trust any custom Certs in KeyChain. 
