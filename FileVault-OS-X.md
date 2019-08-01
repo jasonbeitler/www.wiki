@@ -1,4 +1,9 @@
-FileVault: The Proper Way
+# DO NOT USE THIS IF YOU HAVE A MACBOOK WITH A T2 CHIP
+
+Seems Apple broke some basic functionality and I have yet to find time to sort out a work around. 
+
+
+# FileVault: The Proper Way
 
 ## How It Works (Typical FileVault)
 
