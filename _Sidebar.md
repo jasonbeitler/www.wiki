@@ -8,6 +8,7 @@
 [PF Rules](https://github.com/jasonbeitler/pf_rules) <BR>
 [PMSet](https://github.com/jasonbeitler/pmset) <BR>
 [TimeMachine Fixs](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
+[Apple ID Errors](https://github.com/jasonbeitler/www/wiki/Apple-ID-Errors)<BR>
 ## Linux
 [ArpON](https://github.com/jasonbeitler/www/wiki/Linux-ArpON)<BR>
 [Deny USB HID Linux](https://github.com/jasonbeitler/www/wiki/Deny-USB-HID-Linux)<BR>
