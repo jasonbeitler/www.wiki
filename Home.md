@@ -7,7 +7,7 @@ I looked at some other blogs and wiki's, but didn't really like any of them. Thi
 
 ### Latest Posts
 [Apple ID Errors](https://github.com/jasonbeitler/www/wiki/Apple-ID-Errors)<BR>
-[Timemachine Fixs](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
+[Time Machine Fixes](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
 [RDP SSL](https://github.com/jasonbeitler/www/wiki/Custom-RDP-SSL-Cert)<BR>
 [DNS over TLS](https://github.com/jasonbeitler/dnstls)<BR>
 [PFSense and Duo 2FA](https://github.com/jasonbeitler/www/wiki/PFSense-and-Duo-2FA)<BR>
