@@ -1,4 +1,3 @@
-# Clone a Linux install
 
 If you need to close an install, you can use rsync. It is pretty easy but there are some "got yous", so read carefully. 
 
