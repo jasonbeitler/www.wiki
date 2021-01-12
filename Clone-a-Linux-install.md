@@ -5,9 +5,9 @@ If you need to close an install, you can use rsync. It is pretty easy but there 
 Where it will move the pip(3) apps over, they don't link right. So be sure you reinstall those. To make life easier, do the following.
 
 1. Pull the list of installed apps via pip(3) on the original server.<BR>
-    `$pip(3) list > installed_pip.txt`
+    `$pip(3) list > installed_pip.txt ##note you might need to do this for both user and root`
 2. Once the clone is done you can run the following.<BR>
-    `$pip(3) install -r /path/to/installed_pip.txt`
+    `$pip(3) install -r /path/to/installed_pip.txt ##note you might need to do this for both user and root`
 
 ## Clone install
 
@@ -51,7 +51,7 @@ Where it will move the pip(3) apps over, they don't link right. So be sure you r
 7. Once completed verify with a reboot 
 8. Make sure all the apps still work 
 9. Reinstall the pip(3) apps<BR>
-    `$pip(3) install -r /path/to/installed_pip.txt`<BR>
+    `$pip(3) install -r /path/to/installed_pip.txt ##note you might need to do this for both user and root`<BR>
 10. If you are decommissioning the original server be sure you clean up iptbales (or whatever Firewall you use)
 
  
