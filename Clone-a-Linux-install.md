@@ -1,5 +1,5 @@
 
-If you need to close an install, you can use rsync. It is pretty easy but there are some "got yous", so read carefully. 
+If you need to close an install in the cloud or even locally, you can use rsync. It is pretty easy but there are some "got yous", so read carefully. If your machine hardware is dead, you will want to DD the install to new hardware. 
 
 ## Got yous
 Where it will move the pip(3) apps over, they don't link right. So be sure you reinstall those. To make life easier, do the following.
