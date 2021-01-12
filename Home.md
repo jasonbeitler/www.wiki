@@ -6,6 +6,7 @@ I looked at some other blogs and wiki's, but didn't really like any of them. Thi
 ## Blog over there -->
 
 ### Latest Posts
+[Clone Install](https://github.com/jasonbeitler/www/wiki/Clone-a-Linux-install)<BR>
 [Time Machine Backups](https://github.com/jasonbeitler/www/wiki/TimeMachine_Backups)<BR>
 [Apple ID Errors](https://github.com/jasonbeitler/www/wiki/Apple-ID-Errors)<BR>
 [Time Machine Fixes](https://github.com/jasonbeitler/www/wiki/TimeMachine)<BR>
